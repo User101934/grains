@@ -1,0 +1,71 @@
+/* Reset */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  color: white;
+}
+
+/* Hero */
+.hero {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding-left: 60px;
+
+  position: relative;
+  overflow: hidden;
+
+  background: radial-gradient(
+    circle at 30% 30%,
+    #4f46e5,
+    #1e1b4b 40%,
+    #020617 100%
+  );
+}
+
+/* 🔥 REAL GRAIN (INLINE IMAGE — ALWAYS WORKS) */
+.hero::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+
+  background-image: url("data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAQAAAAAYLlVAAAAZ0lEQVR4Ae3BAQEAAACCIP+vbkhAAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPgGZQABr7tP3QAAAABJRU5ErkJggg==");
+
+  background-size: 4px 4px; /* 🔥 tiny = sharp grain */
+  background-repeat: repeat;
+
+  opacity: 0.25; /* increase to 0.4 if needed */
+
+  pointer-events: none;
+}
+
+/* Keep text above */
+.hero > * {
+  position: relative;
+  z-index: 2;
+}
+
+/* Text */
+h1 {
+  font-size: 48px;
+  margin-bottom: 10px;
+}
+
+p {
+  font-size: 18px;
+  margin-bottom: 20px;
+}
+
+/* Button */
+button {
+  padding: 12px 24px;
+  border: none;
+  border-radius: 25px;
+  background: white;
+  color: black;
+  font-weight: bold;
+  cursor: pointer;
+  width: 180px;
+}

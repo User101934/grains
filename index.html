@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Perfect Grain Final</title>
+
+<style>
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  color: white;
+}
+
+.hero {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding-left: 60px;
+
+  position: relative;
+  overflow: hidden;
+
+  background: radial-gradient(
+    circle at 30% 30%,
+    #5b5cf6,
+    #2a2c7a 40%,
+    #020617 100%
+  );
+}
+
+/* 🔥 FINAL GRAIN */
+.hero::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+
+  background-image: url("data:image/svg+xml,\
+  %3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 300 300'%3E\
+  %3Cfilter id='n'%3E\
+  %3CfeTurbulence type='fractalNoise' baseFrequency='1.4' numOctaves='4' stitchTiles='stitch'/%3E\
+  %3CfeColorMatrix type='matrix' values='\
+  1 0 0 0 0 \
+  0 1 0 0 0 \
+  0 0 1 0 0 \
+  0 0 0 2.8 -0.9'/%3E\
+  %3C/filter%3E\
+  %3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E\
+  %3C/svg%3E");
+
+  background-size: 220px;
+
+  opacity: 0.98; /* 🔥 keep LOW */
+  mix-blend-mode: soft-light;
+
+  pointer-events: none;
+}
+
+.hero > * {
+  position: relative;
+  z-index: 2;
+}
+
+h1 {
+  font-size: 48px;
+  margin-bottom: 10px;
+}
+
+p {
+  font-size: 18px;
+  margin-bottom: 20px;
+}
+
+button {
+  padding: 12px 24px;
+  border: none;
+  border-radius: 25px;
+  background: white;
+  color: black;
+  font-weight: bold;
+  cursor: pointer;
+  width: 180px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="hero">
+  <h1>Developer resources</h1>
+  <p>Beautiful gradient + noise effect</p>
+  <button>Let's go</button>
+</div>
+
+</body>
+</html>
